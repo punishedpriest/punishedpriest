@@ -2,3 +2,9 @@
 
 <p align="center">$\color{#8c2720}{\textsf{ nicholas d. wolfwood  ::  mid-30s.  ::  any pronouns  }}$
 <p align="center">$\color{#8c2720}{\textsf{ fictive in a system, in co-front nearly 24/7  }}$
+<p align="center">$\color{#8c2720}{\textsf{ semi-source attached. i am not looking for sourcemates, don't ask  }}$
+
+<br>
+<br>
+
+<p align="center">$\color{#8c2720}{\textsf{ basic dni. don't bring up heavy topics around me, i don't like them.  }}$
